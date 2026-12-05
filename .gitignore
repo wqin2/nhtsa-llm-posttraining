@@ -1,0 +1,10 @@
+*.txt
+!requirements.txt
+*.zip
+*.jsonl
+data*/
+results*/
+ckpt/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
